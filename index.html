@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Для тебя</title>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<button id="mute" aria-label="Звук">🔊</button>
+<section id="start"><h1>Для тебя</h1><button id="begin">Начать</button></section>
+<section id="game" hidden>
+  <canvas id="gameCanvas"></canvas>
+  <div id="fx"></div>
+  <div id="count"></div>
+  <button id="toHeart" class="corner" hidden>к сердцу</button>
+  <div id="touch"><div><button data-k="left">◀</button><button data-k="right">▶</button></div><button data-k="jump">▲</button></div>
+  <div id="win" hidden><canvas id="dust" aria-hidden="true"></canvas><p id="label">Твоя секретная фраза:</p><p id="secret">Люблю тебя, Солнышко^^</p><div><button id="next">Продолжить</button><button id="open" hidden>Открыть послание</button></div></div>
+</section>
+<section id="heart" hidden>
+  <canvas id="heartCanvas"></canvas>
+  <p id="phrase" aria-live="polite">Нажми на сердце</p>
+  <div class="row"><button class="replay small">играть снова</button></div>
+</section>
+<script type="module" src="js/main.js"></script>
+</body></html>
